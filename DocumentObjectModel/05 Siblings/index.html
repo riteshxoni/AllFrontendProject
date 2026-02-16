@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Siblings</title>
+</head>
+<body>
+    <section>
+        <ul>
+            <li>1</li>
+            <li>2</li>
+            <li>3</li>
+            <li class="four">4</li>
+        </ul>
+    </section>
+    <script>
+        /*
+        let li = document.querySelector("li");
+        console.log(li);
+        console.log(li.parentElement);
+        console.log(li.parentElement.parentElement);
+        console.log(li.parentElement.parentElement.parentElement);
+        console.log(li.parentElement.parentElement.parentElement.parentElement);
+        */
+       /*
+       let ul = document.querySelector("ul");
+       console.log(ul.children);
+       console.log(ul.children[0].innerText);
+       console.log(ul.children[1].innerText);
+       console.log(ul.children[2].innerText);
+       console.log(ul.children[3].innerText);
+
+        ul.children[0].innerText = "One";
+        ul.children[1].innerText = "Two";
+        ul.children[2].innerText = "Three";
+        ul.children[3].innerText = "Four";
+
+        let li = document.querySelector("li");
+        // let li = document.getElementsByTagName("li");
+        // console.log(li);
+        console.log(li.nextElementSibling.nextElementSibling.nextElementSibling.textContent);
+        */
+        
+        let li = document.querySelector(".four");
+        console.log(li.previousElementSibling.previousElementSibling.previousElementSibling.textContent)
+
+       
+    </script>
+</body>
+</html>

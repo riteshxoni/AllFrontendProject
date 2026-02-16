@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    <style>
+        #rounded1
+        {
+            height: 150px;
+            width: 200px;
+            text-align: center;
+            margin-bottom: 10px;
+            background: red;
+            border-radius: 20px;
+        }
+        #rounded2
+        {
+            height: 150px;
+            width: 200px;
+            text-align: center;
+            margin-bottom: 10px;
+            background: red;
+            border-top-left-radius: 20px;
+            border-bottom-right-radius: 20px;
+        }
+        #rounded3
+        {
+            height: 200px;
+            width: 200px;
+            text-align: center;
+            margin-bottom: 10px;
+            background: linear-gradient(red,green,black);
+            border-radius: 50%;
+        }
+        img
+        {
+            border-radius: 20px;
+        }
+    
+        #border-img  
+        {
+            border: 10px transparent solid;
+            padding: 15px;
+            border-image: url('Amazon.jpg') 30 round;
+            
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <div id="rounded1">
+            Rounded Corner
+        </div>
+        <div id="rounded2">
+            Rounded Corner
+        </div>
+        <div id="rounded3">
+            Rounded Corner
+        </div>
+        <div>
+            <img src="./sub1.jpg" alt="">
+        </div>
+        <div id="border-img">
+            This div uses an image border
+        </div>
+    </div>
+</body>
+</html>

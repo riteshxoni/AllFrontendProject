@@ -1,0 +1,204 @@
+body
+{
+    margin: 0px;
+    background: white;
+    color:black;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.header
+{
+    height: 50px;
+    background: white;
+}
+#header img
+{
+    height: 40px;
+    padding: 10px;
+    padding-left: 20px;
+    float: left;
+}
+#slogan
+{
+    font-size: 20px;
+    float: right;
+    padding: 18px;
+    padding-right: 20px;
+}
+
+#nav a
+{
+    text-decoration: none;
+    color: white;
+}
+#nav a:hover
+{
+    background: grey;
+    color: rgb(171, 245, 0);
+    opacity: 0.7;
+}
+#nav
+{
+    clear: both;
+    height: 38px;
+    background: black;
+}
+.links a
+{
+    float: left;
+    padding: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+.buttons
+{
+    padding-right: 20px;
+}
+.buttons a
+{
+    float: right;
+    margin: 5px;
+    padding: 6px;
+    background: blue;
+    border-radius: 100px;
+}
+
+#topB img
+{
+    /* height: 300px; */
+    width: 100%;
+    margin-top: 2px; 
+}
+#subB
+{
+    height: 400px;
+    background: white;
+    border-top: 2px black solid;
+}
+#subB img
+{
+    height: 350px;
+    padding: 20px;
+    border: 5px white solid;
+    border-radius: 100px;
+}
+#sub1 img
+{
+    float: left;
+    width: 45%;
+}
+#sub2 img
+{
+    float: right;
+    width: 45%;
+}
+.topProducts
+{
+    height: 60px;
+    background: #333;
+    color: #a0d66d;
+    font-size: 50px;
+    text-align: center;
+}
+
+#row
+{
+    display: flex;
+    margin: 20px;
+}
+
+.card
+{
+    height: 300;
+    background: gre;
+    border: 1px #333 solid;
+    margin: 5px;
+    border-radius: 10px;
+    text-align: center;
+    padding-bottom:20px;
+}
+
+#row img
+{
+    padding: 20px;
+    height: 200px;
+    width: 200px;
+    border: 5px white solid;
+    border-radius: 50px;
+}
+.card a
+{
+    text-decoration: none;
+    color: white;
+    background: #333;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 5px;
+}
+.card a:hover
+{
+    opacity: 0.7;
+}
+.card p
+{
+    color: #0082ec;
+    font-weight: bold;
+    text-align: justify;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+#footer
+{
+    display: flex;
+    height:200px;
+    background: #333;
+    color: white;
+}
+#footer a
+{
+    text-decoration: none;
+    color: white;
+}
+
+.col-4
+{
+    padding: 20px;
+    padding-top: 0px;
+    width: 25%;
+    height: 200px;
+}
+
+.col-4 h2
+{
+    text-align: left;
+}
+.col-4 ul
+{
+    list-style: none;
+    padding: 0px;
+}
+.col-4 a
+{
+    line-height: 30px;
+}
+
+.icon
+{
+    padding: 20px;
+    padding-top: 0px;
+    width: 25%;
+    height: 250px;
+}
+
+#fheader
+{
+    height: 40px;
+    background: black;
+    color: white;
+    text-align: center;
+}
+#fheader p
+{
+    padding: 8px;
+}
+

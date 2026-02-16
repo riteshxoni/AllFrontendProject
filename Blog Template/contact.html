@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Contact Us | Simple HTML Template</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div id="container">
+        <!-- Header Part -->
+        <div id="header">Shakti Poly Glass</div>
+        <!-- Navigation Part -->
+        <div id="nav">
+            <ul>
+                <li><a href="./index.html">Home</a></li>
+                <li><a href="./about.html">About Us</a></li>
+                <li><a href="./service.html">Services</a></li>
+                <li class="active"><a href="./contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+        <!-- Main Part -->
+        <div id="main">
+            <h1>
+                Welcome to Our Contact Us Page.....
+            </h1>
+            <form onsubmit="formsubmit()">
+                <fieldset>
+                        <legend>Account`Info</legend>
+                        <label>Name</label><br>
+                        <input type="text" name="" id="len2" required><br>
+                        <label>Phone</label><br>
+                        <input type="tel" name="" id="len2" required><br>
+                        <label>Email</label><br>
+                        <input type="email" name="" id="len2" required><br>
+                        <label>Password</label><br>
+                        <input type="password" name="" id="len2" required><br>
+                </fieldset>
+                <fieldset>
+                        <legend>User`Info</legend>
+                        <label>Date Of Birth</label>
+                        <input type="date" name="" id="" required>
+                        <br><br>
+                        <label>Location</label>
+                        <select name="" id="" required>
+                            <option value="ranchi">Ranchi</option>
+                            <option value="dto">Daltonganj</option>
+                        </select>
+                        <br><br>
+                        <label>Gender</label>
+                        <input type="radio" name="gender" id="" checked>Male
+                        <input type="radio" name="gender" id="">Female
+                        <input type="radio" name="gender">Other
+                        <br><br>
+                        <label>Intrests</label>
+                            <input type="checkbox" value="movies" name="intrest">Movies
+                            <input type="checkbox" value="programming" name="intrest" checked>Programming
+                            <input type="checkbox" value="sports" name="intrest">Sports
+                            <input type="checkbox" value="travelling" name="intrest">Travelling
+                        <br><br>
+                        <label>Message</label><br>
+                        <textarea id="text-box"></textarea>
+                        <br><br>
+                        <input type="submit" id="btn" value="Submit">
+                        <!-- <a href="#" id="btn">Send</a> -->
+                        <br><br>
+                </fieldset>
+                
+        </form>
+        </div>
+        <!-- Sidebar -->
+        <div id="sidebar">
+            <h3>Sidebar</h3>
+            <p id="text1"></p>
+        </div>
+        <!-- Footer Part -->
+        <div id="clear"></div>
+        <div id="footer">
+            <p>Copyright &copy; 2025</p>
+        </div>
+    </div>
+    <!-- Javascript Link -->
+     <script>
+        function formsubmit()
+        {
+            alert("form Submitted...");
+        }
+     </script>
+    <script src="./script.js"></script>
+</body>
+</html>

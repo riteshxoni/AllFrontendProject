@@ -1,0 +1,174 @@
+body
+{
+    width: 98%;
+    height: 100%;
+    font-family: Arial;
+}
+
+
+#container
+{
+    height: 100%;
+    width: 100%;
+    position: relative;
+}
+#nav
+{
+    width: 90%;
+    margin: auto;
+    height: 100px;
+    /* background-color: red; */
+    display: flex;
+    /* Y Axis */
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 3vw;
+    font-family:Arial;
+    border-bottom: 2px solid #dadada;
+}
+
+#nav-links
+{
+    display: flex;
+    /* background-color: aliceblue; */
+    gap: 4vw;
+    align-items: center;
+}
+#nav a
+{
+    text-decoration: none;
+    color: black;
+    font-size: 1.5vw;
+    font-weight: 700;
+}
+
+#nav i
+{
+    font-size: 2.5vw;
+    font-weight: 800;
+    display: none;
+}
+#nav button
+{
+    font-size: 1.5vw;
+    padding: 1vw;
+    border: none;
+    color: #fff;
+    background-color: #e4ba84;
+    font-weight: 700;
+    border-radius: 10px;
+}
+
+#content
+{
+    height: calc(100vh - 150px);
+    width: 96%;
+    margin: 10px auto;
+    background-color: burlywood;
+    display: flex;
+    position: relative;
+    overflow: hidden;
+}
+#left
+{
+    /* background-color: crimson; */
+    height: 100%;
+    width: 55%;
+    padding: 4vw 6vw;
+
+}
+#left h1
+{
+    font-size: 3vw;
+    line-height: 4.4vw;
+}
+#left h1 span
+{
+    color: #888DF5;
+}
+#left p
+{
+    font-size: 1.2vw;
+    width: 80%;
+    color:#666;
+    font-weight: 600;
+}
+#right  
+{
+    /* background-color: crimson; */
+    height: 100%;
+    width: 45%;
+    padding: 5vw 4vw;
+}
+#right img
+{
+    height: 100%;
+    width: 100%;
+}
+#content button
+{
+    font-size: 2vw;
+    padding: 1.8vw;
+    border: none;
+    color: #fff;
+    background-color: #888DF5;
+    font-weight: 700;
+    border-radius: 10px;
+}
+/* @media screen and (max-width:720px) */
+@media (max-width:1231px)
+{
+    #nav-links a
+    {
+        font-size: 5vw;
+        display: none;
+    }
+    #nav i
+    {
+        display: block;
+        font-size: 6vw;
+    }
+    #nav a
+    {
+        /* color: white; */
+        font-size: 6vw;
+    }
+    #nav button
+    {
+        display: none;
+    }
+    #content
+    {
+        flex-direction: column;
+    }
+    #left
+    {
+        width: 100%;
+        height: 45%;
+    }
+    #right
+    {
+        width: 100%;
+        height: 55%
+    }
+    #left h1
+    {
+        font-size: 10vw;
+        line-height: 11vw;
+    }
+    #left p
+    {
+        font-size: 3vw;
+        width: 90%;
+        margin-top: 5vw;
+        margin-bottom: 6vw;
+    }
+    #content button
+    {
+        padding: 4vw 10vw;
+        font-size: 3.5vw;
+        border-radius: 4vw;
+        font-weight: 600;
+    }
+    
+}

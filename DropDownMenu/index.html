@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>DropDown Menu</title>
+    <style>
+        *
+        {
+            margin: 0px;
+            padding: 0px;
+            font-family: arial;
+        }
+        ul
+        {
+            list-style: none;
+            background: black;
+            color: white;
+        }
+        ul li
+        {
+            display: inline-block;
+            padding: 10px;
+        }
+        ul li:hover
+        {
+            background-color: green;
+        }
+        .drop-down{display: none;}
+
+        ul li:hover .drop-down
+        {
+            display: block;
+            position: absolute;
+            margin: 10px;
+            margin-left: -10px; 
+        }
+        .drop-down ul li
+        {
+            display: block;
+        }
+
+        .nested-dd{display: none;}
+
+        .drop-down li:hover .nested-dd
+        {
+            display: block;
+            position: absolute;
+            margin-left: 154px; 
+            margin-top: -28px;
+        }
+        .nested-dd ul li
+        {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li>Home</li>
+            <li>About Us</li>
+            <li>Courses
+                <div class="drop-down">
+                    <ul>
+                        <li>Spoken</li>
+                        <li>Computer Software
+                            <div class="nested-dd">
+                               <ul>
+                                <li>Item 1</li>
+                                <li>Item 2</li>
+                                <li>Item 3</li>
+                                <li>Programming</li>
+                               </ul> 
+                            </div>
+                        </li>
+                        <li>Computer Hardware</li>
+                        <li>Coaching</li>
+                    </ul>
+                </div>
+            </li>
+            <li>Contact Us</li>
+        </ul>
+    </nav>
+</body>
+</html>

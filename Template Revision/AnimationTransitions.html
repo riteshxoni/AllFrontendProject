@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    <style>
+        #box
+        {
+            width: 100px;
+            height: 100px;
+            background: black;
+            transition: width 2s;
+            /* transition-delay: 1s; */
+            transition-timing-function: ease-out;
+        }
+        #box:hover
+        {
+            width: 300px;
+        }
+        #box2
+        {
+            height: 100px;
+            width: 100px;
+            background: red;
+            /* keyframes banana padega */
+            animation-name: colorchange;
+            animation-duration: 3s;
+        }
+        /* @keyframes colorchange
+        {
+            from {background-color: red;}
+            to {background-color: blue;}
+        } */
+         @keyframes colorchange
+         {
+            0% {background-color: red;}
+            25% {background-color: yellow;}
+            50% {background-color: green;}
+            75% {background-color: blue;}
+            100% {background-color: bisque;}
+         }
+    </style>
+</head>
+<body>
+    <div id="box"></div>
+    <div id="box2"></div>
+</body>
+</html>
